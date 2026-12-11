@@ -1,0 +1,29 @@
+
+PROJECT: Digital Controller (Simulated)
+
+1. Clock:
+   - Rising-edge-triggered clock.
+   - Output is evaluated at the rising edge.
+
+2. Reset:
+   - Active-high reset.
+   - Reset = 1 forces output to 0.
+   - Reset = 0 allows normal operation.
+
+3. Enable:
+   - Enable = 1 allows operation.
+   - Enable = 0 disables output.
+
+4. Inputs:
+   - Input A and Input B are binary signals.
+   - Valid values are 0 and 1.
+
+5. Output:
+   - Output = 1 only when reset=0,
+     enable=1, input_a=1 and input_b=1.
+   - Otherwise output = 0.
+
+NOTE:
+These are documented design assumptions.
+The practice dataset does not independently
+verify clock timing.

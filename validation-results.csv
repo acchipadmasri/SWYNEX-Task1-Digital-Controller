@@ -1,0 +1,4 @@
+﻿"test_id,test_case,expected,observed,pass_fail,evidence"
+"T01,Normal input,1,1,PASS,Python validation output"
+"T02,Missing input,REJECTED: Missing input,REJECTED: Missing input,PASS,Python validation output"
+"T03,Constraint violation,REJECTED: Invalid binary input,REJECTED: Invalid binary input,PASS,Python validation output"
